@@ -1,4 +1,4 @@
-# The _microstate.cohort_ object
+### About
 
 The _microstate.cohort_ object contains multiple data sets (e.g. multiple participants, scans, or trials in a task-based experiment), in contrast to the [microstate.individual](https://plus-microstate.github.io/individual) object which stores a single scan. In fact, the _microstate.cohort_ object contains a single _microstate.individual_ object per participant/trial/scan (hereon referred to as "individuals"), as well as information such as the condition of each individual and group-level microstate maps and statistics.
 
