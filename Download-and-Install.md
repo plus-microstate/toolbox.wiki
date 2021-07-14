@@ -2,7 +2,7 @@
 
 The easiest way to download the toolbox is to click the following link: 
 
-### [**Download +microstate**](https://github.com/plus-microstate/toolbox/archive/refs/heads/master.zip)
+[**Download +microstate**](https://github.com/plus-microstate/toolbox/archive/refs/heads/master.zip)
 
 Alternatively, the toolbox can be downloaded from [the toolbox GitHub repository](https://github.com/plus-microstate/toolbox). 
 
