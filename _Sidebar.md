@@ -4,6 +4,8 @@
 
 About microstate analysis [Content coming soon]
 
+[Toolbox publications](https://github.com/plus-microstate/toolbox/wiki/Publications)
+
 ## Getting started
 
 [Download and install](https://github.com/plus-microstate/toolbox/wiki/Download-and-Install)
