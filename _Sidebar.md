@@ -17,15 +17,3 @@ About microstate analysis [Content coming soon]
 Tutorials [Content coming soon]
 
 [How to cite](https://github.com/plus-microstate/toolbox/wiki/How-to-cite) 
-
-## Methods of the individual object
-
-[Content coming soon]
-
-## Methods of the cohort object
-
-[Content coming soon]
-
-## Functions
-
-[Content coming soon]
