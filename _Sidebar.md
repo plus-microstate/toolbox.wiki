@@ -18,6 +18,12 @@ Tutorials [Content coming soon]
 
 ## Methods of the individual object
 
+[Content coming soon]
+
 ## Methods of the cohort object
 
+[Content coming soon]
+
 ## Functions
+
+[Content coming soon]
