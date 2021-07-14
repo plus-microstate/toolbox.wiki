@@ -14,7 +14,7 @@ About microstate analysis [Content coming soon]
 
 Tutorials [Content coming soon]
 
-How to cite 
+[How to cite](https://github.com/plus-microstate/toolbox/wiki/How-to-cite) 
 
 ## Methods of the individual object
 
