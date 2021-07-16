@@ -24,16 +24,15 @@ microstate.functions.toolbox_path
 ```
 in the MATLAB console. If installed correctly, this command returns a string containing the directory with the +microstate toolbox. Otherwise, you will receive an error.
 
-### Downloading the tutorial data
+### Downloading the tutorial data and other .mat files
 
-When you download the toolbox via the link above, the example data will not download. This is an issue due to file size - the example data are too large to store locally and are instead stored via [GitHub Large File Storage](https://git-lfs.github.com). While files with the correct names are included in the folder, what is downloaded is a ~130 bytes pointer used by GitHub Large File Storage to link to the full data set, e.g. toolbox-master/examples/example1_EEGcanonicalmaps/example1_data.mat is 133 bytes when downloaded via the link above, while the real data set should be 20 MB. 
+When you download the toolbox via the link above, any file that is saved as a .mat file (including the example data) will not download. This is an issue due to file size - the example data are too large to store locally and are instead stored via [GitHub Large File Storage](https://git-lfs.github.com). While files with the correct names are included in the folder, what is downloaded is a ~130 bytes pointer used by GitHub Large File Storage to link to the full data set, e.g. toolbox-master/examples/example1_EEGcanonicalmaps/example1_data.mat is 133 bytes when downloaded via the link above, while the real data set should be 20 MB. 
 
-To download the full data and run the tutorials, you must manually download the example data and place the data in the correct folders. Instructions are given below:
+This means you will receive errors such as the following any time you try to load a .mat file: 
 
-**Example 1**: Download the example 1 data by clicking this link: [**example1_data.mat**](https://github.com/plus-microstate/toolbox/raw/master/examples/example1_EEGcanonicalmaps/example1_data.mat). If the link has worked correctly, you should have downloaded a 20.4 MB file called "example1_data.mat" in your Downloads folder. Move this to the folder toolbox-master/examples/example1_EEGcanonicalmaps/example1_data.mat, overwriting/replacing the 133 bytes version of this file already in this directory. 
+```Error using load
+Unable to read MAT-file
+PATH/MATFILE.mat.
+Not a binary MAT-file. Try load -ASCII to read as text```
 
-**Example 2**: Download the example 2 data by clicking this link: [**example2_data.mat**](https://github.com/plus-microstate/toolbox/raw/master/examples/example2_MEGtopographicERP/example2_data.mat). If the link has worked correctly, you should have downloaded a 186.9 MB file called "example2_data.mat" in your Downloads folder. Move this to the folder toolbox-master/examples/example2_MEGtopographicERP/example2_data.mat, overwriting/replacing the 134 bytes version of this file already in this directory. 
-
-**Example 3**: This example entirely uses simulated data sets, so nothing needs to be done. 
-
-**Example 4**: Download the example 4 data by clicking this link: [**example4_data.mat**](https://github.com/plus-microstate/toolbox/raw/master/examples/example2_MEGtopographicERP/example2_data.mat). If the link has worked correctly, you should have downloaded a 186.9 MB file called "example2_data.mat" in your Downloads folder. Move this to the folder toolbox-master/examples/example2_MEGtopographicERP/example2_data.mat, overwriting/replacing the 134 bytes version of this file already in this directory. 
+We are currently working on an automated solution to this and hope to get it rolled out ASAP. For now, any time you receive this error, you can manually visit [the GitHub repository](https://github.com/plus-microstate/toolbox), navigate to the file, and click Download. Then replace the file giving errors with the downloaded file, and (hopefully!) this should work. If this solution does not work for you, there is currently an open discussion on this problem on the [Issues Page](https://github.com/plus-microstate/toolbox/issues/2) so it would be appreciated if you let us know there or via [email](mailto:L.Tait@bham.ac.uk).
