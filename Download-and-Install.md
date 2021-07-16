@@ -24,16 +24,10 @@ microstate.functions.toolbox_path
 ```
 in the MATLAB console. If installed correctly, this command returns a string containing the directory with the +microstate toolbox. Otherwise, you will receive an error.
 
-### Downloading the tutorial data and other .mat files
-
-When you download the toolbox via the link above, any file that is saved as a .mat file (including the example data) will not download. This is an issue due to file size - the example data are too large to store locally and are instead stored via [GitHub Large File Storage](https://git-lfs.github.com). While files with the correct names are included in the folder, what is downloaded is a ~130 bytes pointer used by GitHub Large File Storage to link to the full data set, e.g. toolbox-master/examples/example1_EEGcanonicalmaps/example1_data.mat is 133 bytes when downloaded via the link above, while the real data set should be 20 MB. 
-
-This means you will receive errors such as the following any time you try to load a .mat file: 
-
-```Error using load
-Unable to read MAT-file
-PATH/MATFILE.mat.
-Not a binary MAT-file. Try load -ASCII to read as text
+The first time you run the toolbox, you need to install some additional files. This is done by typing
 ```
+microstate.functions.install
+```
+This does not need to be run every time you use +microstate, but it is worth running occasionally since the command will additionally update the toolbox to the latest version if an older version is installed. 
 
-We are currently working on an automated solution to this and hope to get it rolled out ASAP. For now, any time you receive this error, you can manually visit [the GitHub repository](https://github.com/plus-microstate/toolbox), navigate to the file, and click Download. Then replace the file giving errors with the downloaded file, and (hopefully!) this should work. If this solution does not work for you, there is currently an open discussion on this problem on the [Issues Page](https://github.com/plus-microstate/toolbox/issues/2) so it would be appreciated if you let us know there or via [email](mailto:L.Tait@bham.ac.uk).
+If you have already worked through the tutorials, it is much faster to call `microstate.functions.install('-data')`, which will not download the example data. You can always call `microstate.functions.install` with no inputs if you want to install the example data at a later date. 
