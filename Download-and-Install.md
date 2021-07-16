@@ -33,6 +33,7 @@ This means you will receive errors such as the following any time you try to loa
 ```Error using load
 Unable to read MAT-file
 PATH/MATFILE.mat.
-Not a binary MAT-file. Try load -ASCII to read as text```
+Not a binary MAT-file. Try load -ASCII to read as text
+```
 
 We are currently working on an automated solution to this and hope to get it rolled out ASAP. For now, any time you receive this error, you can manually visit [the GitHub repository](https://github.com/plus-microstate/toolbox), navigate to the file, and click Download. Then replace the file giving errors with the downloaded file, and (hopefully!) this should work. If this solution does not work for you, there is currently an open discussion on this problem on the [Issues Page](https://github.com/plus-microstate/toolbox/issues/2) so it would be appreciated if you let us know there or via [email](mailto:L.Tait@bham.ac.uk).
