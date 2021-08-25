@@ -114,6 +114,35 @@ where `ms` is the _microstate.individual_ object. Data can then be added to this
   </tbody>
 </table>
 
+**Simulating data**
+<table>
+  <thead>
+    <tr>
+      <th>Method</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  
+  <tbody>
+    <tr>
+      <td>simulate</td>
+      <td>Wrapper for default simulation pipelines.</td>
+    </tr>
+    <tr>
+      <td>simulate_data</td>
+      <td>Simulate time series data.</td>
+    </tr>
+    <tr>
+      <td>simulate_seq_markov</td>
+      <td>Simulate a Markov chain microstate sequence.</td>
+    </tr>
+    <tr>
+      <td>simulate_seq_randomwalk</td>
+      <td>Simulate a random-walk decision-tree microstate sequence.</td>
+    </tr>
+  </tbody>
+</table>
+
 **Preprocessing data**
 
 <table>
@@ -161,7 +190,7 @@ where `ms` is the _microstate.individual_ object. Data can then be added to this
   </tbody>
 </table>
 
-**Microstate analysis**
+**Clustering/Microstate analysis**
 
 <table>
   <thead>
@@ -199,7 +228,7 @@ where `ms` is the _microstate.individual_ object. Data can then be added to this
   </tbody>
 </table>
 
-**Statistics and visualisation**
+**Statistics, Networks, and Visualisation**
 
 <table>
   <thead>
